@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+anthropic>=0.47.0
+cryptography>=43.0.0
+python-dotenv>=1.0.1
+requests>=2.32.0
+rich>=13.8.0
+pytest>=8.2.0
